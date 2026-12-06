@@ -1,23 +1,47 @@
-# Orbital Intelligence
+# Orbital Intelligence (ORBITALUX)
 
-Explore the planet. Understand the universe.
-Independent science and space research product (Chrome extension first). Not affiliated with NASA or any space agency.
+> Explore the planet. Understand the universe. · Explora. Comprende. Descubre.
 
-## Estado: Etapa 1 completada (base de la extensión)
-Ver `documentation/ROADMAP.md` y `documentation/HANDOFF_PROMPT.md`.
+Producto independiente de inteligencia científica y espacial, que empieza como extensión de Google Chrome.
+**No está afiliado a NASA ni a ninguna agencia espacial.** Usa datos públicos citando la fuente.
+
+![Diseño conceptual de ORBITALUX](assets/concept-orbitalux.png)
+
+> **Diseño conceptual (maqueta).** Esta imagen es una propuesta de diseño, **no una captura de la extensión real**.
+> Las cifras que muestra ("156 fuentes", "Conectado", "Hace 2 min") y varias opciones del menú
+> (p. ej. "Simular escenarios", "Aprender con IA") **no existen todavía** en el código.
+
+## Estado
+
+| Módulo / parte | Estado |
+|---|---|
+| Base de la extensión (Manifest V3, panel lateral, popup, ajustes, EN/ES) | Compila y pasa tests. Sin probar en Chrome real |
+| Space Research (NASA NTRS) | Código hecho. Sin probar contra el servicio real |
+| Mission Explorer (Wikidata) | Código hecho. Sin probar contra el servicio real |
+| Reports (JSON, CSV, versión imprimible) | Código hecho. Sin probar en Chrome real |
+| Backend, base de datos, proxy de IA | Código hecho. Sin probar con Supabase ni proveedor de IA reales |
+| Earth Intelligence, Orbital AI (interfaz) | Pendiente |
+| Cuentas, pagos (Stripe), web comercial, publicación | Pendiente |
+
+Detalle en `documentation/ROADMAP.md`. Para continuar el trabajo: `documentation/HANDOFF_PROMPT.md`.
 
 ## Instalar y probar la extensión (modo desarrollador)
 ```bash
 cd extension
 npm install
-npm run build        # comprueba tipos y genera extension/dist
-npm test             # tests unitarios (i18n)
+npm run build   # comprueba tipos y genera extension/dist
+npm test        # tests unitarios (29)
 ```
 1. Abre `chrome://extensions` y activa **Modo de desarrollador**.
 2. Pulsa **Cargar descomprimida** y elige `extension/dist`.
-3. Pulsa el icono de la extensión y luego **Abrir panel lateral**.
+3. Fija la extensión y abre el panel lateral.
 
-Requiere Chrome 116 o superior (Side Panel API).
+Requiere Chrome 116 o superior (Side Panel API). Permisos: solo `sidePanel` y `storage`;
+el acceso a `ntrs.nasa.gov` y `query.wikidata.org` es opcional y se pide al usarlo.
 
 ## Carpetas
-extension (hecho) · backend, frontend, database, deployment (vacías, etapas 3-6) · assets (logo) · tests · documentation
+`extension` · `backend` · `database` · `documentation` · `deployment` · `assets` · `tests` · `frontend` (reservada)
+
+## Privacidad
+No lee páginas visitadas ni historial. No incluye claves privadas: las del backend van por variables de entorno
+(ver `backend/.env.example` y `documentation/CREDENTIALS.md`). Los textos legales serán borradores a revisar por un abogado.
