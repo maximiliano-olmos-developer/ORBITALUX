@@ -18,7 +18,7 @@ export interface Report {
   bibliography: ReportReference[];
 }
 
-export const REPORT_GENERATOR = 'Orbital Intelligence';
+export const REPORT_GENERATOR = 'ORBITALUX';
 export const MAX_REPORT_ITEMS = 100;
 const ATTRIBUTION = 'Data provided by NASA Scientific and Technical Information Program (ntrs.nasa.gov)';
 

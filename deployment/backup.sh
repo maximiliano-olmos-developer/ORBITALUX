@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Logical backup of the Orbital Intelligence database. Usage: DATABASE_URL=... ./backup.sh [output_dir]
+# Logical backup of the ORBITALUX database. Usage: DATABASE_URL=... ./backup.sh [output_dir]
 # On Supabase, also enable the project's own backups (daily on paid plans; PITR is an add-on): see documentation/CREDENTIALS.md.
 set -euo pipefail
 : "${DATABASE_URL:?Set DATABASE_URL}"

@@ -13,7 +13,7 @@ echo "== Build y tests =="; npm run build; npm test
 cd "$ROOT"
 echo "== Manifest del paquete =="; node scripts/check-manifest.mjs extension/dist/manifest.json
 VERSION="$(node -p "require('./extension/dist/manifest.json').version")"
-OUT="$ROOT/orbital-intelligence-extension-v${VERSION}.zip"; rm -f "$OUT"
+OUT="$ROOT/orbitalux-extension-v${VERSION}.zip"; rm -f "$OUT"
 (cd extension/dist && zip -q -r "$OUT" . -x '*.map' -x '.DS_Store')
 echo "== ZIP =="; ls -lh "$OUT"; shasum -a 256 "$OUT"
 unzip -l "$OUT" | grep -q " manifest.json$" && echo "manifest.json en la raíz del ZIP: OK"

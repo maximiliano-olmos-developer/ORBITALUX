@@ -8,6 +8,6 @@ chrome.runtime.onInstalled.addListener(async (details) => {
   }
   if (details.reason === 'install') {
     // First run: the side panel shows the welcome screen because settings.onboarded is false.
-    console.info('[background] Orbital Intelligence installed');
+    console.info('[background] ORBITALUX installed');
   }
 });

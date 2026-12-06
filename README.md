@@ -11,16 +11,6 @@ Producto independiente de inteligencia científica y espacial, que empieza como 
 > Las cifras que muestra ("156 fuentes", "Conectado", "Hace 2 min") y varias opciones del menú
 > (p. ej. "Simular escenarios", "Aprender con IA") **no existen todavía** en el código.
 
-## Capturas reales (versión de pruebas 0.1.0)
-
-Capturas de la extensión cargada en Chrome en modo desarrollador, tomadas el 6/12/2026. Se hicieron **antes de renombrar el producto**, por eso muestran "Orbital Intelligence" / "Orbital".
-
-| Research (búsqueda `MARTE`, 417 resultados de NASA NTRS) y página de ajustes | Extensión cargada en `chrome://extensions` |
-|---|---|
-| ![Research y ajustes](assets/screenshots/01-research-y-ajustes-v0.1.0.png) | ![Extensión cargada](assets/screenshots/02-extension-cargada-chrome-v0.1.0.png) |
-
-Pendiente de capturar: Missions, Reports y la versión ya renombrada a ORBITALUX.
-
 ## Estado
 
 | Módulo / parte | Estado |

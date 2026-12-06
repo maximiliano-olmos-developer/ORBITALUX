@@ -34,7 +34,7 @@ function App() {
   if (!settings.onboarded) return <div className="shell" style={{ gridTemplateColumns: '1fr' }}><Welcome /></div>;
   return (
     <div className="shell">
-      <nav className="rail" aria-label="Orbital Intelligence">
+      <nav className="rail" aria-label="ORBITALUX">
         <div className="brand"><Logo size={34} /></div>
         {NAV.map(({ id, icon: Icon }) => (
           <button key={id} aria-current={active === id ? 'page' : undefined} onClick={() => setActive(id)}>

@@ -8,7 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "zip": "npm run build && cd dist && zip -r ../orbital-intelligence-extension.zip . -x '*.map'"
+    "zip": "npm run build && cd dist && zip -r ../orbitalux-extension.zip . -x '*.map'"
   },
   "dependencies": {
     "@fontsource-variable/space-grotesk": "^5.1.0",

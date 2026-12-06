@@ -46,7 +46,7 @@ Falla si quedan `[COMPLETAR]`, si el build o los tests fallan, o si el manifest 
 
 ## 7. Cuenta y envío **[web]**
 1. https://chrome.google.com/webstore/devconsole → registra la cuenta de desarrollador y paga la cuota única (el importe lo muestra esa pantalla).
-2. **Nuevo elemento** → sube `orbital-intelligence-extension-v0.1.0.zip`.
+2. **Nuevo elemento** → sube `orbitalux-extension-v0.1.0.zip`.
 3. Copia los textos de `documentation/store/listing.md` (EN y ES), sube icono y capturas, pega la URL de la política y completa "Privacy practices".
 4. **Enviar para revisión.** No está publicada hasta que Google la apruebe y aparezca en la tienda.
 

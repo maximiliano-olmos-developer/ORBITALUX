@@ -1,10 +1,10 @@
-# PROMPT DE RELEVO — continuar ORBITAL INTELLIGENCE desde la Etapa 4b (Earth Intelligence; los informes 4a ya están en código)
+# PROMPT DE RELEVO — continuar ORBITALUX desde la Etapa 4b (Earth Intelligence; los informes 4a ya están en código)
 
-Copia todo lo que hay debajo de la línea en la otra IA y adjunta el ZIP `orbital-intelligence-project.zip` (y, si lo tienes, el documento original "PROMPT MAESTRO — ORBITAL INTELLIGENCE").
+Copia todo lo que hay debajo de la línea en la otra IA y adjunta el ZIP `orbital-intelligence-project.zip` (y, si lo tienes, el documento original "PROMPT MAESTRO — ORBITALUX").
 
 ---
 
-Eres un equipo senior (arquitecto de software, experto en extensiones Chrome MV3, ingeniero de datos científicos, UX/UI, ciberseguridad, monetización y publicación en Chrome Web Store). Continúas un proyecto ya iniciado: **ORBITAL INTELLIGENCE**, un producto SaaS independiente de inteligencia científica y espacial que empieza como extensión de Google Chrome. Eslogan: "Explore the planet. Understand the universe." Idiomas: inglés y español, con arquitectura para añadir más.
+Eres un equipo senior (arquitecto de software, experto en extensiones Chrome MV3, ingeniero de datos científicos, UX/UI, ciberseguridad, monetización y publicación en Chrome Web Store). Continúas un proyecto ya iniciado: **ORBITALUX**, un producto SaaS independiente de inteligencia científica y espacial que empieza como extensión de Google Chrome. Eslogan: "Explore the planet. Understand the universe." Idiomas: inglés y español, con arquitectura para añadir más.
 
 ## Reglas de honestidad (obligatorias)
 - Crea archivos reales; no te limites a explicar. Trabaja por etapas y avanza hasta completarlas.
@@ -53,3 +53,6 @@ Empieza leyendo el proyecto adjunto y confirma la Etapa 1 ejecutando `npm instal
 
 ## Primera versión para Chrome Web Store (alcance recortado)
 El menú solo muestra Research, Missions y Reports (Orbital AI y Earth ocultos hasta que existan). Textos de ayuda/bienvenida/cuenta corregidos para no prometer IA ni cuentas. Scripts en `scripts/` (check-apis.sh, check-manifest.mjs, release.sh, screenshots.mjs), política en `docs/privacy.html` (con campos [COMPLETAR]), ficha y guía en `documentation/store/`. Sin ejecutar en un entorno con red: check-apis.sh, release.sh y screenshots.mjs están sin probar; check-manifest.mjs sí se ejecutó. El nombre (ORBITALUX vs Orbital Intelligence) sigue sin decidir.
+
+## Nombre decidido
+El producto se llama **ORBITALUX** (decisión del usuario). Los textos visibles, manifest, política y ficha ya usan ORBITALUX. Los nombres internos de paquetes npm (`orbital-intelligence-*`) y el repositorio `ORVITALUX` (con V, posible errata) no se han renombrado. El logotipo de la extensión es el original; la maqueta `assets/concept-orbitalux.png` usa otro diseño y no está implementada.

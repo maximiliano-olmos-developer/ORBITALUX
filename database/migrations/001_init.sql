@@ -1,4 +1,4 @@
--- Orbital Intelligence: initial schema (Supabase / PostgreSQL 15+).
+-- ORBITALUX: initial schema (Supabase / PostgreSQL 15+).
 -- Assumes Supabase's `auth` schema (auth.users, auth.uid()) and roles authenticated / service_role.
 -- Column names are English; mapping to the original spec is in database/README.md.
 

@@ -1,7 +1,7 @@
 // Original mark: a planet-sized dot circled by two crossing orbits. No third-party marks.
 export function Logo({ size = 32, spin = false }: { size?: number; spin?: boolean }) {
   return (
-    <svg className={spin ? 'orbit' : undefined} width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="Orbital Intelligence">
+    <svg className={spin ? 'orbit' : undefined} width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="ORBITALUX">
       <defs>
         <linearGradient id="oi-g" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#3b6cff" /><stop offset="1" stopColor="#2dd4bf" />

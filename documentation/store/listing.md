@@ -1,6 +1,6 @@
 # Ficha de Chrome Web Store (borrador)
 
-Nombre (máx. 75): **Orbital Intelligence**  ← cambiar aquí si eliges ORBITALUX (y en `extension/public/_locales/*/messages.json`)
+Nombre (máx. 75): **ORBITALUX**
 Categoría sugerida: Educación (elige la más parecida que ofrezca el panel).
 
 ## English
@@ -9,7 +9,7 @@ Short description (máx. 132):
 
 Detailed description:
 ```
-Orbital Intelligence is an independent research tool for science and space, in your browser's side panel.
+ORBITALUX is an independent research tool for science and space, in your browser's side panel.
 
 • Research – search NASA's public technical reports (NTRS) by topic and year, save publications and compare up to three.
 • Missions – explore space missions from Wikidata: operator, launch and end dates, destination, with a link to the original record.
@@ -19,7 +19,7 @@ Privacy first: no account, no analytics, no tracking. Your saved items stay on y
 
 Every result shows its source and links to the original record. Mission status is derived from dates and may be incomplete; the app says so.
 
-Orbital Intelligence is an independent product. It is not affiliated with or endorsed by NASA, Wikimedia or any space agency.
+ORBITALUX is an independent product. It is not affiliated with or endorsed by NASA, Wikimedia or any space agency.
 ```
 
 ## Español
@@ -28,7 +28,7 @@ Descripción corta (máx. 132):
 
 Descripción detallada:
 ```
-Orbital Intelligence es una herramienta independiente de investigación científica y espacial, en el panel lateral de tu navegador.
+ORBITALUX es una herramienta independiente de investigación científica y espacial, en el panel lateral de tu navegador.
 
 • Research – busca informes técnicos públicos de NASA (NTRS) por tema y año, guarda publicaciones y compara hasta tres.
 • Missions – explora misiones espaciales de Wikidata: operador, fechas de lanzamiento y fin, destino, con enlace al registro original.
@@ -38,7 +38,7 @@ Privacidad primero: sin cuenta, sin analítica, sin rastreo. Lo que guardas se q
 
 Cada resultado muestra su fuente y enlaza al registro original. El estado de las misiones se deduce de las fechas y puede estar incompleto; la aplicación lo avisa.
 
-Orbital Intelligence es un producto independiente. No está afiliado ni respaldado por NASA, Wikimedia ni ninguna agencia espacial.
+ORBITALUX es un producto independiente. No está afiliado ni respaldado por NASA, Wikimedia ni ninguna agencia espacial.
 ```
 
 ## Propósito único (campo "Single purpose")
