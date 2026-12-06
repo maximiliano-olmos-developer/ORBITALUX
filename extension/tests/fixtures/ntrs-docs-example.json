@@ -1,0 +1,24 @@
+{
+  "_note": "Built from the example response in NASA STI OpenAPI Documentation (updated 11/22/2022), abstract shortened. NOT a live capture.",
+  "stats": { "took": 679, "total": 41, "estimate": false, "maxScore": 0 },
+  "results": [
+    {
+      "copyright": { "licenseType": "NO", "determinationType": "PUBLIC_USE_PERMITTED", "thirdPartyContentCondition": "NOT_SET" },
+      "title": "A Demonstration that Correcting for Completeness and Reliability Is Critical for Robust Occurrence Rates",
+      "stiType": "CONFERENCE_PAPER",
+      "stiTypeDetails": "Conference Paper",
+      "authorAffiliations": [
+        { "sequence": 1, "meta": { "author": { "name": "Coughlin, J." }, "organization": { "name": "SETI Institute" } }, "primary": false },
+        { "sequence": 0, "meta": { "author": { "name": "Bryson, S." }, "organization": { "name": "NASA Ames Research Center" } }, "primary": true }
+      ],
+      "id": 20200000325,
+      "center": { "code": "ARC", "name": "Ames Research Center" },
+      "abstract": "A measurement of planetary occurrence rates based on a planet catalog should be robust against details of how initial detections were classified.",
+      "publications": [ { "publicationDate": "2020-01-04T00:00:00.0000000+00:00" } ],
+      "downloadsAvailable": true
+    },
+    { "id": 1, "title": "   " },
+    { "title": "No id" },
+    { "id": 20200000999, "title": "Minimal record" }
+  ]
+}
