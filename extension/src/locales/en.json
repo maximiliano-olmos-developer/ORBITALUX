@@ -52,6 +52,7 @@
   "settings.privacy.title": "Privacy",
   "settings.privacy.body": "Preferences are stored on this device only. No account data is collected in this version.",
   "settings.reset": "Show welcome screen again",
+  "settings.reset.done": "Done. The welcome screen will appear the next time you open the side panel.",
   "account.title": "Account",
   "account.body": "This version works without an account and sends no personal data anywhere. Everything you save stays on this device.",
   "help.title": "Help",

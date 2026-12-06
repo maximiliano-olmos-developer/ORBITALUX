@@ -1,6 +1,6 @@
 {
-  "name": "orbital-intelligence-extension",
-  "version": "0.1.0",
+  "name": "orbitalux-extension",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "scripts": {

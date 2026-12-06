@@ -52,6 +52,7 @@
   "settings.privacy.title": "Privacidad",
   "settings.privacy.body": "Las preferencias se guardan solo en este dispositivo. En esta versión no se recopilan datos de cuenta.",
   "settings.reset": "Volver a mostrar la bienvenida",
+  "settings.reset.done": "Listo. La pantalla de bienvenida aparecerá la próxima vez que abras el panel lateral.",
   "account.title": "Cuenta",
   "account.body": "Esta versión funciona sin cuenta y no envía datos personales a ningún sitio. Todo lo que guardas se queda en este dispositivo.",
   "help.title": "Ayuda",

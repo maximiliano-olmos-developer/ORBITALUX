@@ -2,7 +2,7 @@
 # Comprueba contra los servicios REALES lo que el código solo asumía por documentación.
 # Uso: bash scripts/check-apis.sh
 set -u
-UA="ORBITALUX-check/0.1 (https://github.com/maximiliano-olmos-developer/ORVITALUX)"
+UA="ORBITALUX-check/0.1 (https://github.com/maximiliano-olmos-developer/ORBITALUX)"
 echo "== 1) NASA NTRS: búsqueda 'Kepler' =="
 curl -sS -m 30 -X POST https://ntrs.nasa.gov/api/citations/search \
   -H 'Content-Type: application/json' -H "User-Agent: $UA" \

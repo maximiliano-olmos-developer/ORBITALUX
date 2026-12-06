@@ -11,13 +11,23 @@ Producto independiente de inteligencia científica y espacial, que empieza como 
 > Las cifras que muestra ("156 fuentes", "Conectado", "Hace 2 min") y varias opciones del menú
 > (p. ej. "Simular escenarios", "Aprender con IA") **no existen todavía** en el código.
 
+## Capturas reales (versión de pruebas 0.1.0)
+
+Capturas de la extensión cargada en Chrome en modo desarrollador, tomadas el 6/12/2026. Se hicieron **antes de renombrar el producto**, por eso muestran "Orbital Intelligence" / "Orbital".
+
+| Research (búsqueda `MARTE`, 417 resultados de NASA NTRS) y página de ajustes | Extensión cargada en `chrome://extensions` |
+|---|---|
+| ![Research y ajustes](assets/screenshots/01-research-y-ajustes-v0.1.0.png) | ![Extensión cargada](assets/screenshots/02-extension-cargada-chrome-v0.1.0.png) |
+
+Material para la Chrome Web Store en `store-assets/` (icono 128×128, promo tile 440×280 y capturas 1280×800). Las capturas de Research y Missions son de la versión de pruebas con el nombre anterior en la cabecera del panel; pendiente de capturar Reports y repetirlas con la versión renombrada.
+
 ## Estado
 
 | Módulo / parte | Estado |
 |---|---|
-| Base de la extensión (Manifest V3, panel lateral, popup, ajustes, EN/ES) | Compila y pasa tests. Sin probar en Chrome real |
-| Space Research (NASA NTRS) | Código hecho. Sin probar contra el servicio real |
-| Mission Explorer (Wikidata) | Código hecho. Sin probar contra el servicio real |
+| Base de la extensión (Manifest V3, panel lateral, popup, ajustes, EN/ES) | Compila, pasa tests y se ha cargado en Chrome real (6/12/2026) |
+| Space Research (NASA NTRS) | Probado en Chrome real contra NTRS (búsqueda con resultados, 6/12/2026). NTRS devolvió algún 503 temporal al abrir fichas |
+| Mission Explorer (Wikidata) | Probado en Chrome real contra Wikidata (búsqueda con resultados, 6/12/2026) |
 | Reports (JSON, CSV, versión imprimible) | Código hecho. Sin probar en Chrome real |
 | Backend, base de datos, proxy de IA | Código hecho. Sin probar con Supabase ni proveedor de IA reales |
 | Earth Intelligence, Orbital AI (interfaz) | Pendiente |

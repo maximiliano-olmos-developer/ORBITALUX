@@ -20,9 +20,9 @@ Un abogado debería revisarla antes de publicarla.
 ```bash
 brew install gh && gh auth login
 git add -A && git commit -m "Política de privacidad y scripts de publicación" && git push
-gh api -X POST repos/maximiliano-olmos-developer/ORVITALUX/pages -f 'source[branch]=main' -f 'source[path]=/docs'
+gh api -X POST repos/maximiliano-olmos-developer/ORBITALUX/pages -f 'source[branch]=main' -f 'source[path]=/docs'
 ```
-La URL será `https://maximiliano-olmos-developer.github.io/ORVITALUX/privacy.html` (tarda 1-2 min; ábrela para comprobarla).
+La URL será `https://maximiliano-olmos-developer.github.io/ORBITALUX/privacy.html` (tarda 1-2 min; ábrela para comprobarla).
 
 ## 4. Cargar y probar en Chrome
 ```bash
