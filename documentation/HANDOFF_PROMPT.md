@@ -49,3 +49,7 @@ Hay un test que exige que EN y ES tengan las mismas claves: mantenlo en verde.
 Si te quedas sin espacio, para en un punto estable, deja el proyecto compilando y escribe ese prompt de relevo antes de agotarte.
 
 Empieza leyendo el proyecto adjunto y confirma la Etapa 1 ejecutando `npm install && npm run build && npm test` en `/extension`.
+
+
+## Primera versión para Chrome Web Store (alcance recortado)
+El menú solo muestra Research, Missions y Reports (Orbital AI y Earth ocultos hasta que existan). Textos de ayuda/bienvenida/cuenta corregidos para no prometer IA ni cuentas. Scripts en `scripts/` (check-apis.sh, check-manifest.mjs, release.sh, screenshots.mjs), política en `docs/privacy.html` (con campos [COMPLETAR]), ficha y guía en `documentation/store/`. Sin ejecutar en un entorno con red: check-apis.sh, release.sh y screenshots.mjs están sin probar; check-manifest.mjs sí se ejecutó. El nombre (ORBITALUX vs Orbital Intelligence) sigue sin decidir.

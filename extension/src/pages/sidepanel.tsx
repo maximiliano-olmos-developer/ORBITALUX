@@ -6,11 +6,11 @@ import { ModuleView, type ModuleId } from '../components/ModuleView';
 import { ResearchView } from '../components/ResearchView';
 import { MissionsView } from '../components/MissionsView';
 import { ReportsView } from '../components/ReportsView';
-import { IconAI, IconEarth, IconMissions, IconReports, IconResearch, IconSettings } from '../components/Icons';
+import { IconMissions, IconReports, IconResearch, IconSettings } from '../components/Icons';
 
 const NAV: { id: ModuleId; icon: () => JSX.Element }[] = [
-  { id: 'research', icon: IconResearch }, { id: 'missions', icon: IconMissions },
-  { id: 'ai', icon: IconAI }, { id: 'earth', icon: IconEarth }, { id: 'reports', icon: IconReports },
+  { id: 'research', icon: IconResearch }, { id: 'missions', icon: IconMissions }, { id: 'reports', icon: IconReports },
+  // 'ai' and 'earth' are not shipped in the first release (see documentation/ROADMAP.md).
 ];
 
 function Welcome() {
